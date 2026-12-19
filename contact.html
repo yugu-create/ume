@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>お問い合わせ | 紀州梅酒</title>
+  <meta name="description" content="紀州梅酒へのお問い合わせページです。商品に関するご質問やご相談、大口注文、メディア掲載などお気軽にお問い合わせください。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500&family=Shippori+Mincho:wght@400;500;600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* お問い合わせページ固有スタイル拡張 */
+    .contact-hero {
+      padding: calc(var(--header-h) + 40px) 5vw 40px;
+      background: linear-gradient(var(--green-d), var(--green));
+      color: #fff;
+      text-align: center;
+    }
+    .contact-hero h1 {
+      font-size: clamp(26px, 4vw, 36px);
+      letter-spacing: 0.15em;
+      margin-top: 6px;
+    }
+    .breadcrumb {
+      display: flex;
+      justify-content: center;
+      gap: 8px;
+      font-size: 11px;
+      opacity: 0.8;
+      margin-bottom: 12px;
+    }
+    .breadcrumb a:hover {
+      text-decoration: underline;
+    }
+
+    .contact-container {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 50px 5vw 80px;
+    }
+
+    .contact-lead {
+      text-align: center;
+      font-size: 13px;
+      line-height: 1.8;
+      margin-bottom: 40px;
+    }
+
+    /* フォームスタイル */
+    .contact-form {
+      background: #fffdf8;
+      border: 1px solid rgba(47, 58, 34, 0.15);
+      border-radius: 12px;
+      padding: 36px 32px;
+      box-shadow: 0 10px 30px rgba(47, 58, 34, 0.05);
+    }
+    .form-group {
+      margin-bottom: 24px;
+    }
+    .form-group label {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 500;
+      color: var(--green);
+      font-size: 13px;
+      margin-bottom: 8px;
+    }
+    .badge-required {
+      background: #c2453a;
+      color: #fff;
+      font-size: 10px;
+      padding: 1px 6px;
+      border-radius: 3px;
+    }
+    .badge-optional {
+      background: #8c8c8c;
+      color: #fff;
+      font-size: 10px;
+      padding: 1px 6px;
+      border-radius: 3px;
+    }
+    .form-control {
+      width: 100%;
+      padding: 12px 14px;
+      border: 1px solid #d8d2c0;
+      border-radius: 6px;
+      font-family: var(--sans);
+      font-size: 13px;
+      background: #fff;
+      color: var(--ink);
+      transition: border-color 0.25s, box-shadow 0.25s;
+    }
+    .form-control:focus {
+      outline: none;
+      border-color: var(--gold);
+      box-shadow: 0 0 0 3px rgba(176, 138, 62, 0.2);
+    }
+    textarea.form-control {
+      resize: vertical;
+      min-height: 140px;
+    }
+
+    .form-checkbox {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      margin: 32px 0;
+      font-size: 12px;
+    }
+    .form-checkbox input[type="checkbox"] {
+      width: 16px;
+      height: 16px;
+      accent-color: var(--green);
+      cursor: pointer;
+    }
+
+    .form-submit {
+      text-align: center;
+    }
+    .form-submit .btn {
+      min-width: 220px;
+      cursor: pointer;
+    }
+
+    /* FAQセクション */
+    .faq-section {
+      margin-top: 70px;
+      padding-top: 50px;
+      border-top: 1px dashed rgba(47, 58, 34, 0.2);
+    }
+    .faq-list {
+      margin-top: 24px;
+      display: grid;
+      gap: 16px;
+    }
+    .faq-item {
+      background: #fffdf8;
+      border: 1px solid rgba(47, 58, 34, 0.12);
+      border-radius: 8px;
+      overflow: hidden;
+    }
+    .faq-item summary {
+      padding: 16px 20px;
+      font-weight: 500;
+      font-size: 13.5px;
+      color: var(--green);
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      list-style: none;
+    }
+    .faq-item summary::-webkit-details-marker {
+      display: none;
+    }
+    .faq-item summary::after {
+      content: "＋";
+      font-size: 14px;
+      color: var(--gold);
+    }
+    .faq-item[open] summary::after {
+      content: "－";
+    }
+    .faq-answer {
+      padding: 0 20px 16px;
+      font-size: 12px;
+      line-height: 1.8;
+      border-top: 1px dashed rgba(47, 58, 34, 0.08);
+      margin-top: 4px;
+    }
+
+    @media (max-width: 640px) {
+      .contact-form {
+        padding: 24px 16px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header class="header is-scrolled" id="header">
+    <a class="logo" href="index.html" aria-label="紀州梅酒 トップへ">
+      <span class="logo__mark" aria-hidden="true">✿</span>
+      <span class="logo__text">紀州梅酒<small>KISHU UMESHU</small></span>
+    </a>
+    <nav class="gnav" aria-label="メインメニュー">
+      <a href="index.html#commitment">梅酒へのこだわり</a>
+      <a href="products.html">商品一覧</a>
+      <a href="index.html#enjoy">梅酒の楽しみ方</a>
+      <a href="index.html#story">和歌山の梅について</a>
+      <a href="index.html#news">お知らせ</a>
+      <a href="contact.html" class="is-active">お問い合わせ</a>
+    </nav>
+    <a class="cart-btn" href="products.html"><svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M3 4h2l2.4 11h10.2L20 7H6.2M9 20a1 1 0 1 0 0-.01M17 20a1 1 0 1 0 0-.01" fill="none"
+          stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+      </svg>カート(<span data-cart-count>0</span>)</a>
+    <button class="burger" id="burger" aria-label="メニューを開く" aria-expanded="false" aria-controls="drawer">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <!-- ハンバーガーメニュー -->
+  <div class="overlay" id="overlay" hidden></div>
+  <aside class="drawer" id="drawer" aria-hidden="true">
+    <div class="drawer__head">
+      <span class="logo__text">紀州梅酒<small>KISHU UMESHU</small></span>
+      <button class="drawer__close" id="drawerClose" aria-label="メニューを閉じる">×</button>
+    </div>
+    <ul class="drawer__list">
+      <li><a href="index.html#commitment">梅酒へのこだわり</a></li>
+      <li><a href="products.html">商品一覧</a></li>
+      <li><a href="index.html#enjoy">梅酒の楽しみ方</a></li>
+      <li><a href="index.html#story">和歌山の梅について</a></li>
+      <li><a href="index.html#news">お知らせ</a></li>
+      <li><a href="contact.html">お問い合わせ</a></li>
+    </ul>
+    <a class="btn btn--dark drawer__cart" href="products.html">カート(<span data-cart-count>0</span>)</a>
+  </aside>
+
+  <main>
+    <!-- ページヘッダー -->
+    <header class="contact-hero">
+      <nav class="breadcrumb" aria-label="パンくずリスト">
+        <a href="index.html">ホーム</a>
+        <span>&gt;</span>
+        <span aria-current="page">お問い合わせ</span>
+      </nav>
+      <p class="en">CONTACT US</p>
+      <h1>お問い合わせ</h1>
+    </header>
+
+    <div class="contact-container">
+      <p class="contact-lead">
+        商品のご注文やお届け方法、ギフト対応に関するご質問、大口のご注文など、<br>
+        どんなことでもお気軽にお問い合わせください。<br>
+        内容を確認後、通常 2営業日以内に担当者よりご返信いたします。
+      </p>
+
+      <!-- お問い合わせフォーム -->
+      <form class="contact-form" action="#" method="post" id="contactForm">
+        <div class="form-group">
+          <label for="name">お名前 <span class="badge-required">必須</span></label>
+          <input type="text" id="name" name="name" class="form-control" placeholder="例：紀州 太郎" required>
+        </div>
+
+        <div class="form-group">
+          <label for="email">メールアドレス <span class="badge-required">必須</span></label>
+          <input type="email" id="email" name="email" class="form-control" placeholder="例：info@example.com" required>
+        </div>
+
+        <div class="form-group">
+          <label for="tel">電話番号 <span class="badge-optional">任意</span></label>
+          <input type="tel" id="tel" name="tel" class="form-control" placeholder="例：090-1234-5678">
+        </div>
+
+        <div class="form-group">
+          <label for="category">お問い合わせ種別 <span class="badge-required">必須</span></label>
+          <select id="category" name="category" class="form-control" required>
+            <option value="" disabled selected>選択してください</option>
+            <option value="product">商品について</option>
+            <option value="order">ご注文・配送について</option>
+            <option value="gift">ギフト・のし対応について</option>
+            <option value="business">法人・大口注文のご相談</option>
+            <option value="other">その他のお問い合わせ</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="message">お問い合わせ内容 <span class="badge-required">必須</span></label>
+          <textarea id="message" name="message" class="form-control" placeholder="お問い合わせ内容をご記入ください。" required></textarea>
+        </div>
+
+        <div class="form-checkbox">
+          <input type="checkbox" id="privacy" required>
+          <label for="privacy">プライバシーポリシーに同意する</label>
+        </div>
+
+        <div class="form-submit">
+          <button type="submit" class="btn btn--dark">送信する</button>
+        </div>
+      </form>
+
+      <!-- よくあるご質問 (FAQ) -->
+      <section class="faq-section">
+        <h2 class="center">よくあるご質問</h2>
+        <p class="en center">FAQ</p>
+
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>Q. のしやラッピングの対応は可能ですか？</summary>
+            <div class="faq-answer">
+              はい、各種のし紙（御祝、内祝、お歳暮など）およびメッセージカードを無料で承っております。ご注文手続き時の備考欄にご指定ください。
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Q. 注文してからどのくらいで発送されますか？</summary>
+            <div class="faq-answer">
+              通常ご注文確定後、2〜4営業日以内に和歌山県より発送いたします。お届け日時のご指定も可能です。
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Q. 賞味期限や保管方法について教えてください。</summary>
+            <div class="faq-answer">
+              アルコール飲料のため明確な賞味期限はございませんが、直射日光・高温多湿を避け、涼しい場所で保存してください。開栓後は冷蔵庫に保管し、お早めにお召し上がりいただくことをおすすめします。
+            </div>
+          </details>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <a class="logo" href="index.html"><span class="logo__mark" aria-hidden="true">✿</span><span
+        class="logo__text">紀州梅酒<small>KISHU UMESHU</small></span></a>
+    <nav class="fnav" aria-label="フッターメニュー">
+      <a href="index.html">トップ</a><a href="index.html#commitment">梅酒へのこだわり</a><a href="products.html">商品一覧</a><a href="index.html#enjoy">梅酒の楽しみ方</a><a
+        href="index.html#story">和歌山の梅について</a><a href="index.html#news">お知らせ</a><a href="contact.html">お問い合わせ</a>
+    </nav>
+    <small>© 2026 紀州梅酒. All Rights Reserved.</small>
+  </footer>
+
+  <a class="floatcart" href="products.html" aria-label="カート"><svg viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M3 4h2l2.4 11h10.2L20 7H6.2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"
+        stroke-linejoin="round" />
+      <circle cx="9" cy="19.5" r="1.2" fill="currentColor" />
+      <circle cx="17" cy="19.5" r="1.2" fill="currentColor" />
+    </svg><i data-cart-count>0</i></a>
+  <button class="totop" id="totop" aria-label="ページ上部へ"></button>
+
+  <!-- 商品詳細モーダル -->
+  <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mTitle" hidden>
+    <div class="modal__bg" data-close></div>
+    <div class="modal__box">
+      <button class="modal__close" data-close aria-label="閉じる">×</button>
+      <div class="modal__gallery">
+        <div class="modal__main" id="mMain"><img id="mImg" src="" alt=""></div>
+        <ul class="modal__thumbs" id="mThumbs"></ul>
+      </div>
+      <div class="modal__info">
+        <h3 id="mTitle"></h3>
+        <p class="modal__lead" id="mLead"></p>
+        <p class="price"><b id="mPrice"></b><small>(税込)</small></p>
+        <p class="modal__desc" id="mDesc"></p>
+        <div class="modal__extra" id="mExtra"></div>
+        <dl class="modal__spec" id="mSpec"></dl>
+        <div class="modal__buy">
+          <div class="qty"><button id="qMinus" aria-label="数量を減らす">−</button><output id="qNum" aria-live="polite">1</output><button
+              id="qPlus" aria-label="数量を増やす">+</button></div>
+          <button class="btn btn--dark btn--full" id="addCart">カートに入れる</button>
+        </div>
+        <p class="modal__msg" id="mMsg" role="status"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- カートモーダル -->
+  <div class="modal" id="cartModal" role="dialog" aria-modal="true" aria-labelledby="cartModalTitle" hidden>
+    <div class="modal__bg" data-close-cart></div>
+    <div class="modal__box modal__box--cart">
+      <button class="modal__close" data-close-cart aria-label="閉じる">×</button>
+      <div class="modal__info modal__info--full">
+        <p class="en">SHOPPING CART</p>
+        <h3 id="cartModalTitle">ショッピングカート</h3>
+
+        <div class="cart-modal__content">
+          <p class="cart-modal__empty" id="cartEmpty" hidden>現在、カートに商品は入っていません。</p>
+          <ul class="cart-modal__list" id="cartList"></ul>
+          <div class="cart-modal__summary" id="cartSummary">
+            <div class="cart-modal__total">
+              <span>小計（税込）</span>
+              <b id="cartTotal">¥0</b>
+            </div>
+            <p class="cart-modal__note">※送料・手数料は購入手続き画面で計算されます。</p>
+            <button class="btn btn--dark btn--full" id="checkoutBtn">ご購入手続きへ進む</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

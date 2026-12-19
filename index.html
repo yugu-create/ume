@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>紀州梅酒 | 和歌山の梅が紡ぐ、至福の一杯</title>
+  <meta name="description" content="紀州の豊かな自然と梅づくりへの想いから生まれた梅酒のオンラインショップ。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500&family=Shippori+Mincho:wght@400;500;600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- 商品ボトル用SVGシンボル（実画像に差し替え可） -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="bottle" viewBox="0 0 60 160">
+      <rect x="24" y="2" width="12" height="14" rx="2" fill="#2a2a24" />
+      <path d="M25 16h10v22c0 8 12 14 12 30v82a6 6 0 0 1-6 6H19a6 6 0 0 1-6-6V68c0-16 12-22 12-30z"
+        fill="currentColor" />
+      <rect x="19" y="88" width="22" height="30" rx="2" fill="#f7f1e3" opacity=".9" />
+      <circle cx="30" cy="103" r="6" fill="none" stroke="#b08a3e" stroke-width="1" />
+    </symbol>
+  </svg>
+
+  <header class="header" id="header">
+    <a class="logo" href="#top" aria-label="紀州梅酒 トップへ">
+      <span class="logo__mark" aria-hidden="true">✿</span>
+      <span class="logo__text">紀州梅酒<small>KISHU UMESHU</small></span>
+    </a>
+    <nav class="gnav" aria-label="メインメニュー">
+      <a href="#commitment">梅酒へのこだわり</a>
+      <a href="products.html">商品一覧</a>
+      <a href="#enjoy">梅酒の楽しみ方</a>
+      <a href="#story">和歌山の梅について</a>
+      <a href="#news">お知らせ</a>
+      <a href="contact.html">お問い合わせ</a>
+      <a href="privacy.html">プライバシーポリシー</a>
+    </nav>
+    <a class="cart-btn" href="#products"><svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M3 4h2l2.4 11h10.2L20 7H6.2M9 20a1 1 0 1 0 0-.01M17 20a1 1 0 1 0 0-.01" fill="none"
+          stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+      </svg>カート(<span data-cart-count>0</span>)</a>
+    <button class="burger" id="burger" aria-label="メニューを開く" aria-expanded="false" aria-controls="drawer">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <!-- ハンバーガーメニュー -->
+  <div class="overlay" id="overlay" hidden></div>
+  <aside class="drawer" id="drawer" aria-hidden="true">
+    <div class="drawer__head">
+      <span class="logo__text">紀州梅酒<small>KISHU UMESHU</small></span>
+      <button class="drawer__close" id="drawerClose" aria-label="メニューを閉じる">×</button>
+    </div>
+    <ul class="drawer__list">
+      <li><a href="#commitment">梅酒へのこだわり</a></li>
+      <li><a href="#products">商品一覧</a></li>
+      <li><a href="#enjoy">梅酒の楽しみ方</a></li>
+      <li><a href="#story">和歌山の梅について</a></li>
+      <li><a href="#news">お知らせ</a></li>
+      <li><a href="#contact">お問い合わせ</a></li>
+    </ul>
+    <a class="btn btn--dark drawer__cart" href="#products">カート(<span data-cart-count>0</span>)</a>
+    <a class="drawer__banner" href="#products">オンラインショップ<br>はこちら</a>
+  </aside>
+
+  <main id="top">
+
+    <!-- スライドショー -->
+    <section class="hero" aria-roledescription="carousel" aria-label="メインビジュアル">
+      <div class="hero__slides">
+        <article class="slide is-active" style="--bg: var(--img-hero1)">
+          <div class="slide__bg" data-parallax="0.25"></div>
+          <div class="slide__body">
+            <h1>和歌山の梅が紡ぐ、<br>至福の一杯。</h1>
+            <p>紀州の豊かな自然と、梅づくりへの想いから生まれた梅酒。<br>ひと口飲めば広がる、芳醇な香りとまろやかな甘みを、<br>日常に、少し贅沢なひとときを。</p>
+            <a class="btn btn--line" href="#products">梅酒を選ぶ</a>
+          </div>
+        </article>
+        <article class="slide" style="--bg: var(--img-hero2)">
+          <div class="slide__bg" data-parallax="0.25"></div>
+          <div class="slide__body">
+            <h1>時を重ねた、<br>深みのある味わい。</h1>
+            <p>じっくり熟成させた梅酒は、コクと奥行きのある甘み。<br>ゆっくりと過ごす夜のお供に。</p>
+            <a class="btn btn--line" href="#products">熟成梅酒を見る</a>
+          </div>
+        </article>
+        <article class="slide" style="--bg: var(--img-hero3)">
+          <div class="slide__bg" data-parallax="0.25"></div>
+          <div class="slide__body">
+            <h1>大切な人へ、<br>和歌山の恵みを贈る。</h1>
+            <p>誕生日や記念日、お祝いの贈り物に。<br>上質な梅酒のギフトセットをご用意しました。</p>
+            <a class="btn btn--line" href="#gift">ギフト商品を見る</a>
+          </div>
+        </article>
+      </div>
+      <button class="arrow arrow--prev" data-slide="prev" aria-label="前のスライド"></button>
+      <button class="arrow arrow--next" data-slide="next" aria-label="次のスライド"></button>
+      <div class="hero__count"><b id="slideNow">01</b> / <span id="slideTotal">03</span><i class="bar"><i
+            id="slideBar"></i></i></div>
+    </section>
+
+    <section class="story" id="story">
+      <div class="story__text">
+        <p class="en">BRAND STORY</p>
+        <h2>梅と向き合い、味わいを育てる。</h2>
+        <p>一粒の梅に込められた、自然の恵み。<br>その魅力を最大限に引き出すために、<br>素材選びから仕上げまで丁寧に向き合っています。</p>
+      </div>
+      <div class="story__img" data-parallax="0.08" role="img" aria-label="和歌山の海と梅畑の風景"></div>
+    </section>
+
+    <section class="commit" id="commitment">
+      <p class="en center">OUR COMMITMENT</p>
+      <h2 class="center">おいしさを生み出す、3つのこだわり。</h2>
+      <ul class="commit__list">
+        <li><span class="circle circle--ume" data-parallax="-0.04"></span>
+          <div><em>01</em>
+            <h3>厳選された梅</h3>
+            <p>和歌山の豊かな風土が<br>育んだ梅を大切に。</p>
+          </div>
+        </li>
+        <li><span class="circle circle--jar" data-parallax="-0.06"></span>
+          <div><em>02</em>
+            <h3>丁寧な製法</h3>
+            <p>素材の個性を活かす、<br>こだわりのものづくり。</p>
+          </div>
+        </li>
+        <li><span class="circle circle--glass" data-parallax="-0.04"></span>
+          <div><em>03</em>
+            <h3>奥深い味わい</h3>
+            <p>香り、甘み、酸味が織りなす<br>上質な一杯。</p>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <section class="products" id="products">
+      <p class="en center">OUR PRODUCTS</p>
+      <h2 class="center">お気に入りの一杯を見つける。</h2>
+      <div class="products__wrap">
+        <button class="arrow arrow--sm arrow--prev" data-scroll="-1" aria-label="前の商品"></button>
+        <ul class="products__list" id="productList">
+          <li class="card" data-id="nankou">
+            <img src="img/h.png" alt="" class="bottle"><div>
+              <h3>紀州南高梅酒</h3>
+              <p>梅本来の豊かな香りと<br>まろやかな甘みを。</p><b>¥1,650<small>(税込)</small></b>
+            </div><button class="card__btn" aria-label="紀州南高梅酒の詳細を見る"></button>
+          </li>
+          <li class="card" data-id="jukusei">
+            <img src="img/i.png" alt="" class="bottle"><div>
+              <h3>熟成梅酒</h3>
+              <p>時間を重ねた、<br>深みのある味わい。</p><b>¥2,200<small>(税込)</small></b>
+            </div><button class="card__btn" aria-label="熟成梅酒の詳細を見る"></button>
+          </li>
+          <li class="card" data-id="hachimitsu">
+            <img src="img/j.png" alt="" class="bottle"><div>
+              <h3>はちみつ梅酒</h3>
+              <p>はちみつのやさしい甘さが<br>広がる一杯。</p><b>¥1,870<small>(税込)</small></b>
+            </div><button class="card__btn" aria-label="はちみつ梅酒の詳細を見る"></button>
+          </li>
+          <li class="card" data-id="gift" id="gift">
+            <img src="img/k.jpg" alt="" class="bottle2"><div>
+              <h3>梅酒ギフトセット</h3>
+              <p>大切な人へ、<br>特別な贈り物を。</p><b>¥3,850<small>(税込)</small></b>
+            </div><button class="card__btn" aria-label="梅酒ギフトセットの詳細を見る"></button>
+          </li>
+        </ul>
+      </div>
+      <p class="center"><a class="btn btn--dark" href="products.html">商品一覧を見る</a></p>
+    </section>
+
+    <section class="enjoy" id="enjoy">
+      <div class="enjoy__bg" data-parallax="0.2"></div>
+      <div class="enjoy__body">
+        <h2>今日の気分で、<br>楽しみ方いろいろ。</h2>
+        <p>ロック、ソーダ割り、お湯割り。<br>その日の気分や食事に合わせて、<br>梅酒の新しい魅力をお楽しみください。</p>
+        <!-- id="openEnjoyModal" を追加 -->
+        <a class="btn btn--line btn--sm" href="#enjoy" id="openEnjoyModal">楽しみ方を見る</a>
+      </div>
+    </section>
+
+    <section class="giftband">
+      <div class="giftband__body">
+        <h2>大切な人へ、<br>和歌山の恵みを贈る。</h2>
+        <p>誕生日や記念日、お祝いの贈り物に。<br>上質な梅酒で、特別な時間を届けませんか。</p>
+        <a class="btn btn--line btn--sm btn--ink" href="gift.html">ギフト商品を見る</a>
+      </div>
+      <div class="giftband__img" data-parallax="0.1" aria-hidden="true"></div>
+    </section>
+
+    <section class="info" id="news">
+      <div class="news">
+        <h2>NEWS<small>お知らせ</small></h2>
+        <ul>
+          <li><time>2026.11.01</time><a href="#news">オンラインショップをオープンしました</a></li>
+          <li><time>2026.10.20</time><a href="#news">秋の限定商品のご案内</a></li>
+          <li><time>2026.10.05</time><a href="#news">和歌山の梅づくりについて</a></li>
+        </ul>
+      </div>
+      <div class="contact" id="contact">
+        <span class="mail" aria-hidden="true"></span>
+        <div>
+          <p>一杯の梅酒から、広がるご縁を。</p><small>商品についてのご質問など、お気軽にお問い合わせください。</small><br><a class="btn btn--line btn--sm"
+            href="contact.html">お問い合わせ</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="logo" href="#top"><span class="logo__mark" aria-hidden="true">✿</span><span
+        class="logo__text">紀州梅酒<small>KISHU UMESHU</small></span></a>
+    <nav class="fnav" aria-label="フッターメニュー">
+      <a href="#top">トップ</a><a href="#commitment">梅酒へのこだわり</a><a href="products.html">商品一覧</a><a href="#enjoy">梅酒の楽しみ方</a><a
+        href="#story">和歌山の梅について</a><a href="#news">お知らせ</a><a href="contact.html">お問い合わせ</a><a href="privacy.html">プライバシーポリシー</a>
+    </nav>
+    <small>© 2026 紀州梅酒. All Rights Reserved.</small>
+  </footer>
+
+  <a class="floatcart" href="#products" aria-label="カート"><svg viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M3 4h2l2.4 11h10.2L20 7H6.2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"
+        stroke-linejoin="round" />
+      <circle cx="9" cy="19.5" r="1.2" fill="currentColor" />
+      <circle cx="17" cy="19.5" r="1.2" fill="currentColor" />
+    </svg><i data-cart-count>0</i></a>
+  <button class="totop" id="totop" aria-label="ページ上部へ"></button>
+
+  <!-- 商品モーダル（内容は script.js の products から商品ごとに差し替わります） -->
+  <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mTitle" hidden>
+    <div class="modal__bg" data-close></div>
+    <div class="modal__box">
+      <button class="modal__close" data-close aria-label="閉じる">×</button>
+      <div class="modal__gallery">
+        <div class="modal__main" id="mMain"><img id="mImg" src="" alt=""></div>
+        <ul class="modal__thumbs" id="mThumbs"></ul>
+      </div>
+      <div class="modal__info">
+        <h3 id="mTitle"></h3>
+        <p class="modal__lead" id="mLead"></p>
+        <p class="price"><b id="mPrice"></b><small>(税込)</small></p>
+        <p class="modal__desc" id="mDesc"></p>
+        <div class="modal__extra" id="mExtra"></div>
+        <dl class="modal__spec" id="mSpec"></dl>
+        <div class="modal__buy">
+          <div class="qty"><button id="qMinus" aria-label="数量を減らす">−</button><output id="qNum" aria-live="polite">1</output><button
+              id="qPlus" aria-label="数量を増やす">+</button></div>
+          <button class="btn btn--dark btn--full" id="addCart">カートに入れる</button>
+        </div>
+        <p class="modal__msg" id="mMsg" role="status"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- 梅酒の楽しみ方モーダル（新規追加） -->
+  <div class="modal" id="enjoyModal" role="dialog" aria-modal="true" aria-labelledby="enjoyModalTitle" hidden>
+    <div class="modal__bg" data-close-enjoy></div>
+    <div class="modal__box modal__box--enjoy">
+      <button class="modal__close" data-close-enjoy aria-label="閉じる">×</button>
+      <div class="modal__info modal__info--full">
+        <p class="en">HOW TO ENJOY</p>
+        <h3 id="enjoyModalTitle">紀州梅酒のおすすめの楽しみ方</h3>
+        <p class="modal__lead">気分や季節に合わせた、至福の一杯を。</p>
+
+        <div class="enjoy-grid">
+          <div class="enjoy-card">
+            <div class="enjoy-card__head">
+              <span class="enjoy-card__badge">定番</span>
+              <h4>ロック（On the Rocks）</h4>
+            </div>
+            <p class="enjoy-card__ratio">おすすめ比率：梅酒 100%</p>
+            <p class="enjoy-card__desc">大きめの氷を浮かべて。氷がゆっくり溶けるにつれて変化する、梅酒本来の豊かな香りと深いコクをお楽しみいただけます。</p>
+          </div>
+
+          <div class="enjoy-card">
+            <div class="enjoy-card__head">
+              <span class="enjoy-card__badge">爽やか</span>
+              <h4>ソーダ割り（Plum Soda）</h4>
+            </div>
+            <p class="enjoy-card__ratio">おすすめ比率：梅酒 1 ： 炭酸水 1〜2</p>
+            <p class="enjoy-card__desc">強炭酸で割ることで、梅のすっきりとした酸味が引き立ちます。食中酒としても、暑い日のリフレッシュにも最適です。</p>
+          </div>
+
+          <div class="enjoy-card">
+            <div class="enjoy-card__head">
+              <span class="enjoy-card__badge">芳醇</span>
+              <h4>お湯割り（Hot Plum Wine）</h4>
+            </div>
+            <p class="enjoy-card__ratio">おすすめ比率：梅酒 1 ： お湯 1.5</p>
+            <p class="enjoy-card__desc">温めることで梅の香りがパッと立ち上ります。肌寒い季節の夜や、一日の終わりのリラックスタイムにおすすめです。</p>
+          </div>
+
+          <div class="enjoy-card">
+            <div class="enjoy-card__head">
+              <span class="enjoy-card__badge">アレンジ</span>
+              <h4>カクテル・デザート割り</h4>
+            </div>
+            <p class="enjoy-card__ratio">緑茶割り / 牛乳割り / アイスがけ</p>
+            <p class="enjoy-card__desc">緑茶で割って和風カクテルに、または牛乳やバニラアイスにかけて大人のデザートとしてもお楽しみいただけます。</p>
+          </div>
+        </div>
+
+        <div class="modal__enjoy-foot">
+          <button class="btn btn--dark" data-close-enjoy>閉じる</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- カートモーダル -->
+<div class="modal" id="cartModal" role="dialog" aria-modal="true" aria-labelledby="cartModalTitle" hidden>
+  <div class="modal__bg" data-close-cart></div>
+  <div class="modal__box modal__box--cart">
+    <button class="modal__close" data-close-cart aria-label="閉じる">×</button>
+    <div class="modal__info modal__info--full">
+      <p class="en">SHOPPING CART</p>
+      <h3 id="cartModalTitle">ショッピングカート</h3>
+
+      <div class="cart-modal__content">
+        <!-- カートが空のメッセージ -->
+        <p class="cart-modal__empty" id="cartEmpty" hidden>現在、カートに商品は入っていません。</p>
+
+        <!-- カートの商品リスト -->
+        <ul class="cart-modal__list" id="cartList"></ul>
+
+        <!-- カート合計エリア -->
+        <div class="cart-modal__summary" id="cartSummary">
+          <div class="cart-modal__total">
+            <span>小計（税込）</span>
+            <b id="cartTotal">¥0</b>
+          </div>
+          <p class="cart-modal__note">※送料・手数料は購入手続き画面で計算されます。</p>
+          <button class="btn btn--dark btn--full" id="checkoutBtn">ご購入手続きへ進む</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

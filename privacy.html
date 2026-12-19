@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>プライバシーポリシー | 紀州梅酒</title>
+  <meta name="description" content="紀州梅酒のプライバシーポリシー（個人情報保護方針）のページです。お客様の個人情報の取り扱いについて記載しています。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500&family=Shippori+Mincho:wght@400;500;600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* プライバシーポリシーページ固有スタイル拡張 */
+    .policy-hero {
+      padding: calc(var(--header-h) + 40px) 5vw 40px;
+      background: linear-gradient(var(--green-d), var(--green));
+      color: #fff;
+      text-align: center;
+    }
+    .policy-hero h1 {
+      font-size: clamp(26px, 4vw, 36px);
+      letter-spacing: 0.15em;
+      margin-top: 6px;
+    }
+    .breadcrumb {
+      display: flex;
+      justify-content: center;
+      gap: 8px;
+      font-size: 11px;
+      opacity: 0.8;
+      margin-bottom: 12px;
+    }
+    .breadcrumb a:hover {
+      text-decoration: underline;
+    }
+
+    .policy-container {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 50px 5vw 80px;
+    }
+
+    .policy-box {
+      background: #fffdf8;
+      border: 1px solid rgba(47, 58, 34, 0.15);
+      border-radius: 12px;
+      padding: 40px 36px;
+      box-shadow: 0 10px 30px rgba(47, 58, 34, 0.05);
+    }
+
+    .policy-box p.lead-text {
+      font-size: 13px;
+      line-height: 1.8;
+      margin-bottom: 30px;
+    }
+
+    .policy-section {
+      margin-bottom: 32px;
+    }
+
+    .policy-section h2 {
+      font-size: 16px;
+      color: var(--green);
+      border-bottom: 1px dashed rgba(176, 138, 62, 0.4);
+      padding-bottom: 6px;
+      margin-bottom: 12px;
+      letter-spacing: 0.05em;
+    }
+
+    .policy-section p,
+    .policy-section li {
+      font-size: 12.5px;
+      line-height: 1.9;
+      color: var(--ink);
+    }
+
+    .policy-section ul {
+      list-style: disc;
+      padding-left: 20px;
+      margin-top: 8px;
+    }
+
+    .policy-footer-date {
+      text-align: right;
+      font-size: 12px;
+      margin-top: 40px;
+      font-family: var(--serif);
+      color: var(--gold);
+    }
+
+    @media (max-width: 640px) {
+      .policy-box {
+        padding: 24px 18px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header class="header is-scrolled" id="header">
+    <a class="logo" href="index.html" aria-label="紀州梅酒 トップへ">
+      <span class="logo__mark" aria-hidden="true">✿</span>
+      <span class="logo__text">紀州梅酒<small>KISHU UMESHU</small></span>
+    </a>
+    <nav class="gnav" aria-label="メインメニュー">
+      <a href="index.html#commitment">梅酒へのこだわり</a>
+      <a href="products.html">商品一覧</a>
+      <a href="index.html#enjoy">梅酒の楽しみ方</a>
+      <a href="index.html#story">和歌山の梅について</a>
+      <a href="index.html#news">お知らせ</a>
+      <a href="contact.html">お問い合わせ</a>
+      <a href="privacy.html">プライバシーポリシー</a>
+    </nav>
+    <a class="cart-btn" href="products.html"><svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M3 4h2l2.4 11h10.2L20 7H6.2M9 20a1 1 0 1 0 0-.01M17 20a1 1 0 1 0 0-.01" fill="none"
+          stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+      </svg>カート(<span data-cart-count>0</span>)</a>
+    <button class="burger" id="burger" aria-label="メニューを開く" aria-expanded="false" aria-controls="drawer">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <!-- ハンバーガーメニュー -->
+  <div class="overlay" id="overlay" hidden></div>
+  <aside class="drawer" id="drawer" aria-hidden="true">
+    <div class="drawer__head">
+      <span class="logo__text">紀州梅酒<small>KISHU UMESHU</small></span>
+      <button class="drawer__close" id="drawerClose" aria-label="メニューを閉じる">×</button>
+    </div>
+    <ul class="drawer__list">
+      <li><a href="index.html#commitment">梅酒へのこだわり</a></li>
+      <li><a href="products.html">商品一覧</a></li>
+      <li><a href="index.html#enjoy">梅酒の楽しみ方</a></li>
+      <li><a href="index.html#story">和歌山の梅について</a></li>
+      <li><a href="index.html#news">お知らせ</a></li>
+      <li><a href="contact.html">お問い合わせ</a></li>
+    </ul>
+    <a class="btn btn--dark drawer__cart" href="products.html">カート(<span data-cart-count>0</span>)</a>
+  </aside>
+
+  <main>
+    <!-- ページヘッダー -->
+    <header class="policy-hero">
+      <nav class="breadcrumb" aria-label="パンくずリスト">
+        <a href="index.html">ホーム</a>
+        <span>&gt;</span>
+        <span aria-current="page">プライバシーポリシー</span>
+      </nav>
+      <p class="en">PRIVACY POLICY</p>
+      <h1>プライバシーポリシー</h1>
+    </header>
+
+    <div class="policy-container">
+      <div class="policy-box">
+        <p class="lead-text">
+          紀州梅酒オンラインショップ（以下、「当ショップ」）は、お客様の個人情報の重要性を認識し、個人情報の保護に関する法律（個人情報保護法）を遵守するとともに、以下のプライバシーポリシーに基づき、適切な取り扱いに努めます。
+        </p>
+
+        <section class="policy-section">
+          <h2>1. 個人情報の定義</h2>
+          <p>本プライバシーポリシーにおいて「個人情報」とは、生存する個人に関する情報であって、当該情報に含まれる氏名、生年月日、住所、電話番号、連絡先その他の記述等により特定の個人を識別できるものを指します。</p>
+        </section>
+
+        <section class="policy-section">
+          <h2>2. 個人情報の収集方法</h2>
+          <p>当ショップは、お客様が商品のご注文、お問い合わせ、会員登録等を行う際に、氏名、ご住所、メールアドレス、電話番号などの個人情報をお尋ねすることがあります。</p>
+        </section>
+
+        <section class="policy-section">
+          <h2>3. 個人情報の利用目的</h2>
+          <p>収集した個人情報は、以下の目的のために利用いたします。</p>
+          <ul>
+            <li>商品の発送、代金決済、関連するアフターサービスの提供</li>
+            <li>ご注文内容や配送方法に関する確認・ご連絡</li>
+            <li>お問い合わせに対する回答や、必要なご連絡</li>
+            <li>新商品やキャンペーン、イベント情報などのご案内（希望者のみ）</li>
+            <li>サービス改善やショップ運営向上のための分析・アンケート</li>
+          </ul>
+        </section>
+
+        <section class="policy-section">
+          <h2>4. 個人情報の第三者提供</h2>
+          <p>当ショップは、次に掲げる場合を除いて、あらかじめお客様の同意を得ることなく、第三者に個人情報を提供することはありません。ただし、個人情報保護法その他の法令で認められる場合を除きます。</p>
+          <ul>
+            <li>国の機関もしくは地方公共団体またはその委託を受けた者が法令の定める事務を遂行することに対して協力する必要がある場合</li>
+            <li>商品の配送にあたり、運送会社に対して配送に必要な最小限の情報を開示する場合</li>
+          </ul>
+        </section>
+
+        <section class="policy-section">
+          <h2>5. 安全管理措置</h2>
+          <p>当ショップは、個人情報の紛失、破壊、改ざん及び漏洩などを防止するため、適切なセキュリティ対策を講じ、個人情報の厳重な管理を行います。</p>
+        </section>
+
+        <section class="policy-section">
+          <h2>6. プライバシーポリシーの変更</h2>
+          <p>本ポリシーの内容は、法令その他本ポリシーに別段の定めのある事項を除いて、お客様に通知することなく変更することができるものとします。変更後のプライバシーポリシーは、本ウェブサイトに掲載したときから効力を生じるものとします。</p>
+        </section>
+
+        <section class="policy-section">
+          <h2>7. お問い合わせ窓口</h2>
+          <p>本ポリシーに関するお問い合わせは、下記のお問い合わせフォームよりお願いいたします。</p>
+          <p style="margin-top: 10px;"><a href="contact.html" style="color: var(--gold); text-decoration: underline;">お問い合わせページへ</a></p>
+        </section>
+
+        <p class="policy-footer-date">制定日：2026年11月1日<br>紀州梅酒 店主</p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <a class="logo" href="index.html"><span class="logo__mark" aria-hidden="true">✿</span><span
+        class="logo__text">紀州梅酒<small>KISHU UMESHU</small></span></a>
+    <nav class="fnav" aria-label="フッターメニュー">
+      <a href="index.html">トップ</a><a href="index.html#commitment">梅酒へのこだわり</a><a href="products.html">商品一覧</a><a href="index.html#enjoy">梅酒の楽しみ方</a><a
+        href="index.html#story">和歌山の梅について</a><a href="index.html#news">お知らせ</a><a href="contact.html">お問い合わせ</a>
+    </nav>
+    <small>© 2026 紀州梅酒. All Rights Reserved.</small>
+  </footer>
+
+  <a class="floatcart" href="products.html" aria-label="カート"><svg viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M3 4h2l2.4 11h10.2L20 7H6.2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"
+        stroke-linejoin="round" />
+      <circle cx="9" cy="19.5" r="1.2" fill="currentColor" />
+      <circle cx="17" cy="19.5" r="1.2" fill="currentColor" />
+    </svg><i data-cart-count>0</i></a>
+  <button class="totop" id="totop" aria-label="ページ上部へ"></button>
+
+  <!-- 商品詳細モーダル -->
+  <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mTitle" hidden>
+    <div class="modal__bg" data-close></div>
+    <div class="modal__box">
+      <button class="modal__close" data-close aria-label="閉じる">×</button>
+      <div class="modal__gallery">
+        <div class="modal__main" id="mMain"><img id="mImg" src="" alt=""></div>
+        <ul class="modal__thumbs" id="mThumbs"></ul>
+      </div>
+      <div class="modal__info">
+        <h3 id="mTitle"></h3>
+        <p class="modal__lead" id="mLead"></p>
+        <p class="price"><b id="mPrice"></b><small>(税込)</small></p>
+        <p class="modal__desc" id="mDesc"></p>
+        <div class="modal__extra" id="mExtra"></div>
+        <dl class="modal__spec" id="mSpec"></dl>
+        <div class="modal__buy">
+          <div class="qty"><button id="qMinus" aria-label="数量を減らす">−</button><output id="qNum" aria-live="polite">1</output><button
+              id="qPlus" aria-label="数量を増やす">+</button></div>
+          <button class="btn btn--dark btn--full" id="addCart">カートに入れる</button>
+        </div>
+        <p class="modal__msg" id="mMsg" role="status"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- カートモーダル -->
+  <div class="modal" id="cartModal" role="dialog" aria-modal="true" aria-labelledby="cartModalTitle" hidden>
+    <div class="modal__bg" data-close-cart></div>
+    <div class="modal__box modal__box--cart">
+      <button class="modal__close" data-close-cart aria-label="閉じる">×</button>
+      <div class="modal__info modal__info--full">
+        <p class="en">SHOPPING CART</p>
+        <h3 id="cartModalTitle">ショッピングカート</h3>
+
+        <div class="cart-modal__content">
+          <p class="cart-modal__empty" id="cartEmpty" hidden>現在、カートに商品は入っていません。</p>
+          <ul class="cart-modal__list" id="cartList"></ul>
+          <div class="cart-modal__summary" id="cartSummary">
+            <div class="cart-modal__total">
+              <span>小計（税込）</span>
+              <b id="cartTotal">¥0</b>
+            </div>
+            <p class="cart-modal__note">※送料・手数料は購入手続き画面で計算されます。</p>
+            <button class="btn btn--dark btn--full" id="checkoutBtn">ご購入手続きへ進む</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
